@@ -36,6 +36,9 @@ body:not(.title) #titleCard { opacity: 0; transform: translateY(-46%); pointer-e
 #start:hover { background: #fff; }
 #start:disabled { background: transparent; color: var(--paper); border: 1px solid var(--line); letter-spacing: .1em; cursor: default; font-size: 14px; }
 
+.repo-link { display: block; width: fit-content; margin-top: 22px; padding: 4px 0; font-size: 13px; letter-spacing: .08em; color: var(--paper); opacity: .8; text-decoration: none; border-bottom: 1px dashed currentColor; }
+.repo-link:hover, .repo-link:focus-visible { opacity: 1; border-bottom-style: solid; }
+
 /* ---- in-game interface ---- */
 #hud, #keys, #toast, #touch { transition: opacity .8s; }
 body.title #hud, body.title #keys, body.title #touch, body.clean #hud, body.clean #keys, body.clean #touch { opacity: 0; pointer-events: none; }
